@@ -1,0 +1,33 @@
+{
+  "name": "incident-md",
+  "version": "0.1.0",
+  "description": "An incident response plugin for Obsidian.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "esbuild src/main.ts --bundle --format=cjs --external:obsidian --outfile=main.js --watch",
+    "build": "esbuild src/main.ts --bundle --format=cjs --external:obsidian --outfile=main.js --minify"
+  },
+  "keywords": [
+    "obsidian-plugin",
+    "incident-response"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.5",
+    "@types/react": "^18.0.26",
+    "@types/react-dom": "^18.0.9",
+    "esbuild": "0.17.19",
+    "obsidian": "^1.1.9",
+    "typescript": "^5.0.4"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tslib": "^2.5.0",
+    "chart.js": "^4.2.1",
+    "date-fns": "^2.29.3",
+    "chartjs-adapter-date-fns": "^3.0.0"
+  }
+}

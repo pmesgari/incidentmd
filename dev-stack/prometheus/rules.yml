@@ -1,0 +1,21 @@
+groups:
+- name: node_alerts
+  rules:
+  - alert: HighCpuLoad
+    expr: 100 - (avg by(instance) (rate(node_cpu_seconds_total{mode="idle"}[1m])) * 100) > 80
+    for: 1m
+    labels:
+      severity: critical
+      service: node
+    annotations:
+      summary: "High CPU load on {{ $labels.instance }}"
+      description: "CPU load is over 80% on instance {{ $labels.instance }}."
+
+  - alert: AlwaysFiringTestAlert
+    expr: vector(1)
+    labels:
+      severity: warning
+      service: test
+    annotations:
+      summary: "This is a test alert that is always firing."
+      description: "Used for testing the Alertmanager pipeline."

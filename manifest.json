@@ -1,0 +1,10 @@
+{
+  "id": "incident-md",
+  "name": "Incident.md",
+  "version": "0.1.0",
+  "minAppVersion": "1.1.9",
+  "description": "A local-first incident response platform for Obsidian.",
+  "author": "Payam Mesgari",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

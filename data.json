@@ -1,0 +1,12 @@
+{
+  "configFilePath": "incident-config.yaml",
+  "activeEnvironmentName": "default",
+  "environments": [
+    {
+      "name": "development",
+      "alertmanagerUrl": "http://localhost:9093/",
+      "prometheusUrl": "http://localhost:9090/",
+      "apiToken": ""
+    }
+  ]
+}

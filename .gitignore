@@ -1,0 +1,5 @@
+node_modules
+obsidian-developer-docs
+
+.DS_Store
+.hotreload
